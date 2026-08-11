@@ -1,1 +1,6 @@
-# ADDB6311-Assignment-1
+This project is a small database system I built for a kayak upgrade shop as part of my coursework. The idea was to take a bunch of flat files and turn them into a proper relational database.
+The database tracks kayaks, customers, and the upgrades they get. There's four main tables - one for the kayaks in stock, one for customer details, one that lists available upgrade options, and a junction table that ties everything together when a customer actually gets work done.
+Table creation and data population - setting up the schema and loading in the sample data, the user management - creating separate logins with different permission levels (one person can only view data, another can only insert), A few SQL queries - joining tables together to pull out useful info like customer names with their kayak types and upgrade details, Some PL/SQL (well, T-SQL actually) - using cursors to loop through records and format output, plus adding a discount for a specific customer, A view - filtering out only customers from a particular area
+SQL Server (the assignment was Oracle-based originally but I adapted it to SSMS)
+T-SQL for the procedural bits
+This was a learning exercise so the database is pretty small - only a handful of records in each table, it runs on SQL server management studio 2022
